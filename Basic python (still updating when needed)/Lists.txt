@@ -1,0 +1,52 @@
+Lists in python
+List = [n1,n2,...]
+# the elements in the lits are not required to be the same data type
+- for example:
+myFavSong = ["lemon", "uchiagehanabi", 90, "stay"]
+data = [[1,2,3],[3,1,1],[9,3,1]]
+
+# indexing
+0-based index
+we can also use negative indices (it will start from the end)
+Use a pair of square bracket to accessing elements using indices
+- for example:
+print(data[2])
+
+#Slicing
+list[starting index:ending index(exclusive)]
+default: starting index = 0, ending index = length of the list
+You can also use negative index
+- for example:
+print(myFavSong[1:])
+print(myFavSong[0:-1])
+
+#changing list
+Change the value in place using indices or slicing
+myFavSong[:2] = ["Kenshi", "Daoko"]
+myFavSong[0] = "Lemon"
+myFavSong[1] = "Uchiage Hanabi"
+
+#Useful functions with lists
+len(list): return the length of the list
+sorted(list): return a sorted version of a list
+sum(list), max(list), min(list)
+
+
+#Interlude: Objects
+Objects carry something around with them. These thinsg can be accessed using dot syntax
+Functions attached to an object are called methods
+other things are called attributes
+
+#List methods
+List.append(value): add a value to the end of the list, no return value
+list.pop(): remove and return the last element of the list
+list.index(value): return the 0-based index of the value in the list
+value in list: return true or false based on whether the value is in the list or not
+
+#tuple: is almost the same as lists
+2 keys differences
+- declare:
+tuples = (1,2,23,1)
+tuples = 1,2,32,3,1
+- immutable
+myTuple = (1,2,2,31)

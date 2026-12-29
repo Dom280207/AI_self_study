@@ -1,0 +1,10 @@
+combine boolean values using and, or, not
+in some case, "and" will be prioritized compared to or. It is useful to use () in these cases
+if condition:
+    code 
+elif condition:
+    code
+else: 
+    code
+bool(int) return false when this is 0
+bool(string) return false when it is an empty string

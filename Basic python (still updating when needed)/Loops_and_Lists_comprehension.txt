@@ -1,0 +1,22 @@
+Loops in python
+for value in lists/tuple
+- for example:
+for name in nameList:
+    print(name, end = ' ')
+range(start = 0, stop, step=1) returns a sequence of numbers, end number is excluded
+- for example:
+for num in range(0, 21, 2):
+    if num % 2 == 0:
+        print(f"{num} is even!")
+    else: print(f"{num} is odd!")
+#while loops:
+while condition:
+    code
+
+
+#list comprehensions
+[expression for item in iterable if condition]
+To choose between two values, put if/else before for:
+
+["even" if x % 2 == 0 else "odd" for x in range(3)]
+# ['even', 'odd', 'even']

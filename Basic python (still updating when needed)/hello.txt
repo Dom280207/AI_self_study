@@ -1,0 +1,8 @@
+print("message")
+print(value)
+type(variable): return what kind of data type the variable is
+Arithmetic operation:
++,-,*,/, //(remove fractional parts), %, ** (power),-a 
+order of operations: PEMDAS(parentheses, exponentiation, multipication, divison, addition, substraction)
+builtin functions for working with number: min(a,b,c,...), max(a,b,c,..), abs(a), int(), float() (can be called on a string)
+int() #truncate the fractional parts

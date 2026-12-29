@@ -1,0 +1,11 @@
+help(name of function): give you in4 about the function
+def name_of_function(parameters):
+    """ docstring"""
+    //code
+    return value
+when we use docstring with help, help will return the docstring
+without return, we will receive none
+default argument
+Function applied to function: you can use function as arguments for others
+Note: in round function, if ndigits is negative, it will round the integer part, just like the fractional ones
+input(name) to read data from keyboard for a variable
