@@ -1,0 +1,22 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "An",
+      "age": 18,
+      "score": 8.5
+    },
+    {
+      "id": 2,
+      "name": "Binh",
+      "age": 19,
+      "score": 7.0
+    },
+    {
+      "id": 3,
+      "name": "Chi",
+      "age": 18,
+      "score": 9.2
+    }
+  ]
+}
